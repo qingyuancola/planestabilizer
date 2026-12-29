@@ -1,0 +1,8 @@
+# Gradle local cache & incremental build state
+.gradle/
+
+# Local machine SDK path (do not commit)
+local.properties
+
+# Build outputs; the debug APK is archived explicitly
+app/build/
